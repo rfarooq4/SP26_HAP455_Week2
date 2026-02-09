@@ -19,6 +19,8 @@ def main():
     rob_gab()
     jia_xun()
     nav_ros()
+    far_rab()
+
     # ==== END STUDENT FUNCTION CALLS ====
 
 
@@ -87,6 +89,11 @@ def nav_ros():
     print("Patient Name: Lisa Thompson")
     print("Patient Age: 52")
     print("Diagnosis: Heart Disease")
+
+def far_rab():
+    print("Patient Name: Huda Marwa")
+    print("Patient Age: 28")
+    print("Diagnosis: Arthritis ")
 
 # ==== END STUDENT CODE SECTION ====
 
